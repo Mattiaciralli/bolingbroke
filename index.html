@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Termini e privacy di Bolingbroke</title>
+<meta name="claude:search" content="Pagina legale del bot Discord Bolingbroke, usato per il roleplay di un server: contiene i Termini di servizio e l'Informativa sulla privacy in italiano, secondo il GDPR. Ha lo stile del logo del bot, una scritta corsiva retrò color crema bordata di blu notte con strati sfalsati azzurro, fucsia e arancio, e tre schede riassuntive su cosa il bot salva, cosa non salva e quali diritti hai. Equivale alle pagine terms of service e privacy policy di un bot Discord.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE friendly but clear legal document
+   IDEA a retro sticker sheet in the Bolingbroke logo style: cream fill, navy outline, cyan, pink and orange offset layers
+   PICTURE the wordmark as a big sticker, then three summary stickers: what it keeps, what it doesn't, your rights
+   COLOUR cream ground, navy ink and outlines; cyan, pink and orange only as offset layers, markers and stripes
+   TYPE Pacifico for section titles, echoing the script logo + Rubik for the main title and text
+   LAYOUT sticky navy bar; sticker left, title right; three stickers in a row; one text column below; phone stacks title, sticker, cards */
+:root{color-scheme:light dark;--bg:light-dark(#fdf6ec,#0c1a33);--ink:light-dark(#0f213f,#fdf6ec);--mute:light-dark(#4a5670,#b9c3d8);--card:light-dark(#ffffff,#132a50);--line:light-dark(#0f213f,#fdf6ec);--rule:light-dark(#eadfcd,#26406a);--soft:light-dark(#f5ead8,#11254a);--link:light-dark(#c2005a,#5fe0f2);--navy:#0f213f;--cream:#fdf6ec;--cyan:#00d2ee;--pink:#ff1478;--orange:#ffab00}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Rubik",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img{max-width:100%}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.pad{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1080px;margin:0 auto}
+.bar{background:var(--navy);color:var(--cream);z-index:5}
+.bar .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding-block:6px}
+.brand{display:inline-flex;align-items:center;gap:10px;min-height:48px;color:var(--cream);text-decoration:none;font:400 22px/1 "Pacifico",cursive}
+.brand img{width:38px;height:38px;border-radius:50%;border:2px solid var(--cream);object-fit:cover;flex:none}
+.links{display:flex;flex-wrap:wrap;gap:2px;margin-inline:-10px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;border-radius:8px;color:var(--cream);text-decoration:none;font-weight:500;font-size:15px;white-space:nowrap}
+.links a:hover{background:rgba(253,246,236,.12)}
+.hero{padding-top:clamp(28px,5vw,56px);padding-bottom:clamp(24px,4vw,44px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px 52px;align-items:center}
+.sticker{order:-1;margin:0 18px 18px 0;background:#fff;border:3px solid var(--line);border-radius:30px;overflow:hidden;box-shadow:6px 6px 0 var(--cyan),12px 12px 0 var(--pink),18px 18px 0 var(--orange);animation:pop .8s cubic-bezier(.2,.8,.3,1.2) .15s both}
+.sticker img{display:block;width:100%;height:auto;aspect-ratio:16/7;object-fit:cover}
+@keyframes pop{from{transform:translate(12px,12px);box-shadow:0 0 0 var(--cyan),0 0 0 var(--pink),0 0 0 var(--orange)}}
+h1{font:800 clamp(34px,4.6vw,48px)/1.05 "Rubik",system-ui,sans-serif;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+.lead{font-size:18px;margin:0 0 10px}
+.date{font-size:15px;color:var(--mute);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;padding-right:8px;padding-bottom:8px}
+.card{background:var(--card);border:3px solid var(--line);border-radius:22px;padding:18px 22px 20px;box-shadow:8px 8px 0 var(--c)}
+.card h2{font:400 28px/1.35 "Pacifico",cursive;margin:0 0 8px}
+.card ul{list-style:none;margin:0;padding:0}
+.card li{position:relative;padding-left:24px;margin:7px 0;font-size:16px;line-height:1.4}
+.card li::before{content:"";position:absolute;left:0;top:.3em;width:12px;height:12px;border-radius:50%;background:var(--c);border:2px solid var(--line)}
+.c1{--c:var(--cyan)}
+.c2{--c:var(--pink)}
+.c3{--c:var(--orange)}
+.doc{padding-top:clamp(44px,6vw,76px);padding-bottom:24px}
+.doc section{max-width:740px}
+.doc section+section{margin-top:64px}
+.doc section+section::before{content:"";display:block;width:150px;height:15px;margin-bottom:36px;border-radius:8px;background:linear-gradient(var(--cyan) 0 5px,var(--pink) 5px 10px,var(--orange) 10px 15px)}
+.doc h2{font:400 clamp(32px,4.4vw,44px)/1.3 "Pacifico",cursive;margin:0 0 14px;text-shadow:2px 2px 0 var(--cyan),4px 4px 0 var(--pink),6px 6px 0 var(--orange)}
+.doc h3{font-size:19px;font-weight:700;line-height:1.3;margin:34px 0 8px}
+.doc p{margin:0 0 12px}
+.doc ul{margin:0 0 12px;padding-left:22px}
+.doc li{margin:5px 0}
+.doc li::marker{color:var(--pink)}
+.intro{font-size:18px;color:var(--mute)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:separate;border-spacing:0;font-size:16px;line-height:1.45;margin:10px 0 14px;background:var(--card);border:3px solid var(--line);border-radius:16px;overflow:hidden}
+th{text-align:left;font-weight:700;background:var(--soft);padding:11px 14px;border-bottom:2px solid var(--line)}
+td{vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--rule)}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:500}
+.contact{background:var(--card);border:3px solid var(--line);border-radius:22px;padding:20px 24px;box-shadow:8px 8px 0 var(--orange);margin-right:8px}
+.stripes{height:18px;margin-top:64px;background:linear-gradient(var(--cyan) 0 6px,var(--pink) 6px 12px,var(--orange) 12px 18px)}
+.foot{background:var(--navy);color:#d9e0ee;font-size:15px}
+.foot .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-block:22px}
+.foot .who{display:flex;align-items:center;gap:12px}
+.foot img{width:44px;height:44px;border-radius:50%;border:2px solid var(--cream);object-fit:cover}
+.foot a{color:var(--cream)}
+@media(min-width:900px){.bar{position:sticky;top:0}html{scroll-padding-top:80px}}
+@media(max-width:800px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.sticker{order:0;max-width:560px}.cards{grid-template-columns:minmax(0,1fr);max-width:520px}}
+@media(max-width:600px){table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding:10px 14px;border-bottom:1px solid var(--rule)}.stack tr:last-child{border-bottom:0}.stack td{border:0;padding:3px 0}.stack td::before{content:attr(data-l);display:block;font-size:13px;font-weight:500;color:var(--mute)}.stack td:first-child::before{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sticker{animation:none}}
+</style>
+</head>
+<body>
+<header class="bar pad">
+  <div class="wrap">
+    <a class="brand" href="#breve" aria-label="Bolingbroke, torna all'inizio">
+      <img src="monogram.webp" alt="" width="38" height="38">
+      Bolingbroke
+    </a>
+    <nav class="links" aria-label="Sezioni">
+      <a href="#termini">Termini di servizio</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#contatti">Contatti</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero pad" id="breve">
+  <div class="wrap">
+    <div>
+      <h1>Termini di servizio e informativa sulla privacy</h1>
+      <p class="lead">Bolingbroke è il bot Discord che gestisce il roleplay del server. Salva solo ciò che serve al gioco, non vende nulla e cancella i tuoi dati quando lo chiedi.</p>
+      <p class="date">Ultimo aggiornamento: 8 dicembre 2026</p>
+    </div>
+    <div class="sticker"><img src="wordmark.webp" alt="Bolingbroke" width="1672" height="941"></div>
+  </div>
+</div>
+
+<div class="pad">
+  <div class="wrap cards" aria-label="In breve">
+    <div class="card c1">
+      <h2>Cosa salva</h2>
+      <ul>
+        <li>ID e nome utente Discord</li>
+        <li>Impostazioni del bot nel server</li>
+        <li>Schede personaggio e dati di gioco</li>
+        <li>Log tecnici, per massimo 30 giorni</li>
+      </ul>
+    </div>
+    <div class="card c2">
+      <h2>Cosa non salva</h2>
+      <ul>
+        <li>I messaggi della chat, a parte i comandi</li>
+        <li>Email, password, indirizzo IP</li>
+        <li>Dati di pagamento</li>
+        <li>Niente pubblicità, niente vendita di dati</li>
+      </ul>
+    </div>
+    <div class="card c3">
+      <h2>I tuoi diritti</h2>
+      <ul>
+        <li>Vedere i dati che ti riguardano</li>
+        <li>Correggerli</li>
+        <li>Farli cancellare</li>
+        <li>Fare reclamo al Garante privacy</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<main class="doc pad">
+  <div class="wrap">
+
+  <section id="termini">
+    <h2>Termini di servizio</h2>
+    <p class="intro">Questi termini regolano l'uso di Bolingbroke («il bot»), il bot Discord che gestisce il roleplay del server. Usando il bot, cioè eseguendo i suoi comandi o interagendo con le sue funzioni, accetti questi termini. Se non li accetti, non usarlo.</p>
+
+    <h3>Valgono anche le regole di Discord e del server</h3>
+    <p>Bolingbroke funziona su Discord, quindi devi rispettare anche i <a href="https://discord.com/terms">Termini di servizio di Discord</a>, le <a href="https://discord.com/guidelines">Linee guida della community</a> e il regolamento del server in cui usi il bot.</p>
+
+    <h3>Chi può usarlo</h3>
+    <p>Puoi usare Bolingbroke solo se hai l'età minima richiesta da Discord nel tuo paese. Usandolo confermi di averla.</p>
+
+    <h3>Cosa fa il bot</h3>
+    <p>Bolingbroke serve a gestire il gioco di ruolo del server: creare e modificare schede personaggio, usare i comandi di gioco e configurare il bot per il server. È gratuito, senza abbonamenti né acquisti.</p>
+
+    <h3>Cosa non puoi fare</h3>
+    <ul>
+      <li>usare il bot per molestare, minacciare o discriminare altri utenti;</li>
+      <li>inserire nelle schede o nei comandi contenuti illegali, sessualmente espliciti dove non sono ammessi, o che violano il diritto d'autore o la privacy di altre persone;</li>
+      <li>inviare comandi in massa o con script automatici, o sovraccaricare il bot di proposito;</li>
+      <li>sfruttare bug o errori per ottenere vantaggi nel gioco: se ne trovi uno, segnalalo;</li>
+      <li>tentare di accedere ai dati di altri utenti o a funzioni del bot che non ti sono destinate.</li>
+    </ul>
+
+    <h3>I tuoi contenuti restano tuoi</h3>
+    <p>Nomi, descrizioni, storie e immagini che inserisci nelle schede restano tuoi. Ci dai il permesso di salvarli e mostrarli nel server solo per far funzionare il bot. Sei responsabile di quello che scrivi: lo staff del server può modificare o rimuovere i contenuti che violano questi termini o il regolamento.</p>
+
+    <h3>Gli elementi di gioco non hanno valore reale</h3>
+    <p>Eventuali valute, oggetti, livelli o statistiche esistono solo all'interno del gioco. Non hanno valore economico, non si possono convertire in denaro e possono essere modificati o azzerati, per esempio per correggere un errore o riequilibrare il gioco.</p>
+
+    <h3>Il bot può cambiare o fermarsi</h3>
+    <p>Bolingbroke è fornito «così com'è». Può andare offline, avere errori, cambiare funzioni o essere interrotto in qualsiasi momento, anche senza preavviso. Facciamo il possibile per non perdere dati, ma non possiamo garantirlo: se una scheda è importante per te, tienine una copia.</p>
+
+    <h3>Chi viola le regole può essere bloccato</h3>
+    <p>Se violi questi termini, lo sviluppatore o lo staff del server possono limitarti o impedirti l'uso del bot, per un periodo o per sempre, ed eliminare i contenuti legati alla violazione.</p>
+
+    <h3>Limiti di responsabilità</h3>
+    <p>Nei limiti consentiti dalla legge, lo sviluppatore non risponde di danni derivanti dall'uso del bot o dall'impossibilità di usarlo, dalla perdita di dati di gioco o dai contenuti inseriti da altri utenti. Restano salvi i diritti che la legge ti riconosce e che non possono essere esclusi.</p>
+
+    <h3>Modifiche a questi termini</h3>
+    <p>Possiamo aggiornare questi termini. La versione in vigore è sempre su questa pagina, con la data dell'ultimo aggiornamento in alto. Se continui a usare il bot dopo una modifica, accetti la nuova versione. Le modifiche importanti vengono annunciate anche nel server.</p>
+
+    <h3>Legge applicabile</h3>
+    <p>Questi termini sono regolati dalla legge italiana.</p>
+  </section>
+
+  <section id="privacy">
+    <h2>Informativa sulla privacy</h2>
+    <p class="intro">Questa informativa spiega quali dati raccoglie Bolingbroke, perché, per quanto tempo li conserva e quali diritti hai, come previsto dal Regolamento europeo sulla protezione dei dati (GDPR, Regolamento UE 2016/679).</p>
+
+    <h3>Chi tratta i tuoi dati</h3>
+    <p>Il titolare del trattamento è lo sviluppatore di Bolingbroke. Per qualsiasi richiesta sui tuoi dati, vedi la sezione <a href="#contatti">Contatti</a>.</p>
+
+    <h3>Quali dati salviamo, perché e per quanto</h3>
+    <div class="scroll">
+      <table class="stack">
+        <thead><tr><th>Dato</th><th>Perché serve</th><th>Per quanto tempo</th></tr></thead>
+        <tbody>
+          <tr><td data-l="Dato">ID utente e nome utente Discord</td><td data-l="Perché serve">Collegare a te personaggi e dati di gioco</td><td data-l="Per quanto tempo">Finché usi il bot o fino a quando chiedi la cancellazione</td></tr>
+          <tr><td data-l="Dato">ID del server, dei canali e dei ruoli</td><td data-l="Perché serve">Configurare il bot nel server, per esempio i canali di gioco e i permessi</td><td data-l="Per quanto tempo">Finché il bot è nel server; cancellati entro 30 giorni dalla sua rimozione</td></tr>
+          <tr><td data-l="Dato">Schede personaggio e dati di gioco: nomi, descrizioni, immagini, statistiche, inventario</td><td data-l="Perché serve">Far funzionare il roleplay</td><td data-l="Per quanto tempo">Finché non li elimini tu o lo staff, o fino a quando chiedi la cancellazione</td></tr>
+          <tr><td data-l="Dato">Testo e opzioni che scrivi nei comandi</td><td data-l="Perché serve">Eseguire il comando che hai chiesto</td><td data-l="Per quanto tempo">Solo il tempo del comando; ciò che entra in una scheda segue la riga sopra</td></tr>
+          <tr><td data-l="Dato">Log tecnici: comando usato, data e ora, eventuali errori</td><td data-l="Perché serve">Correggere problemi e prevenire abusi</td><td data-l="Per quanto tempo">Al massimo 30 giorni</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Cosa non raccogliamo</h3>
+    <p>Bolingbroke non salva i messaggi della chat, a parte il testo dei comandi rivolti a lui, e non ha accesso ai messaggi privati che scambi con altri utenti. Non raccoglie email, password, numero di telefono, indirizzo IP o dati di pagamento. Non vende dati, non mostra pubblicità e non ti traccia fuori da Discord.</p>
+
+    <h3>Su quale base li trattiamo</h3>
+    <ul>
+      <li><strong>Esecuzione del servizio che usi</strong> (art. 6, par. 1, lett. b del GDPR): senza ID utente e dati di gioco il bot non può gestire i tuoi personaggi.</li>
+      <li><strong>Legittimo interesse</strong> (art. 6, par. 1, lett. f del GDPR) per i log tecnici, che servono a tenere il bot funzionante e sicuro.</li>
+    </ul>
+
+    <h3>Con chi li condividiamo</h3>
+    <p>Solo con chi serve a far funzionare il bot:</p>
+    <ul>
+      <li>Discord, la piattaforma su cui il bot opera, che tratta i dati secondo la propria <a href="https://discord.com/privacy">informativa sulla privacy</a>;</li>
+      <li>il fornitore di hosting su cui girano il bot e il suo database, che conserva i dati per nostro conto.</li>
+    </ul>
+    <p>Gli altri membri del server vedono i contenuti che il bot mostra nei canali, come le schede pubblicate. Non cediamo i dati a nessun altro, salvo quando lo impone la legge.</p>
+
+    <h3>Dove sono conservati e come li proteggiamo</h3>
+    <p>I dati sono conservati sui server del fornitore di hosting. Solo lo sviluppatore vi ha accesso e li usa esclusivamente per gli scopi descritti qui. Se il fornitore si trova fuori dall'Unione europea, il trasferimento avviene con le garanzie previste dal GDPR, come le clausole contrattuali standard.</p>
+
+    <h3>I tuoi diritti</h3>
+    <p>In qualsiasi momento puoi chiedere di:</p>
+    <ul>
+      <li>accedere ai dati che ti riguardano e riceverne una copia;</li>
+      <li>correggerli se sono sbagliati;</li>
+      <li>cancellarli, insieme ai tuoi personaggi;</li>
+      <li>limitarne l'uso od opporti al trattamento;</li>
+      <li>riceverli in un formato leggibile da un computer (portabilità).</li>
+    </ul>
+    <p>Rispondiamo entro un mese. Se ritieni che i tuoi dati siano trattati in modo scorretto, puoi presentare reclamo al <a href="https://www.garanteprivacy.it">Garante per la protezione dei dati personali</a>.</p>
+
+    <h3>Minori</h3>
+    <p>Il bot è destinato a chi ha l'età minima richiesta da Discord nel proprio paese. Se scopriamo di aver raccolto dati di una persona che non la raggiunge, li cancelliamo.</p>
+
+    <h3>Modifiche a questa informativa</h3>
+    <p>Se cambiano i dati che raccogliamo o il modo in cui li usiamo, aggiorniamo questa pagina e la data in alto. Le modifiche importanti vengono annunciate anche nel server.</p>
+  </section>
+
+  <section id="contatti">
+    <h2>Contatti</h2>
+    <div class="contact">
+      <p>Per domande su questi termini, per esercitare i tuoi diritti sui dati o per segnalare un problema, contatta lo sviluppatore di Bolingbroke su Discord, oppure apri una richiesta allo staff del server in cui è attivo il bot, che la inoltrerà allo sviluppatore.</p>
+      <p style="margin:0">Per farti cancellare i dati basta scrivere «cancella i miei dati» con il tuo nome utente Discord.</p>
+    </div>
+  </section>
+
+  </div>
+</main>
+
+<div class="stripes" aria-hidden="true"></div>
+<footer class="foot pad">
+  <div class="wrap">
+    <span class="who"><img src="monogram.webp" alt="" width="44" height="44">Bolingbroke non è affiliato a Discord Inc.</span>
+    <a href="#breve">Torna all'inizio</a>
+  </div>
+</footer>
+
+<script>
+{
+  const alias = {termini:'termini', terms:'termini', tos:'termini', 'terms-of-service':'termini', privacy:'privacy', 'privacy-policy':'privacy', informativa:'privacy', contatti:'contatti', breve:'breve'};
+  const go = () => {
+    let k = '';
+    try { k = decodeURIComponent(location.hash.slice(1)).toLowerCase(); } catch (e) { return; }
+    const id = alias[k];
+    if (!id) return;
+    const el = document.getElementById(id);
+    if (el) el.scrollIntoView({block:'start'});
+  };
+  addEventListener('hashchange', go);
+  if (document.readyState === 'complete') go(); else addEventListener('load', go);
+}
+</script>
+</body>
+</html>
